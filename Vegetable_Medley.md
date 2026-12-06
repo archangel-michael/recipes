@@ -46,6 +46,25 @@ Estimated from standard can sizes (15 oz corn, 14.5 oz green beans, 8 oz water c
 
 ---
 
+## Paste into MyNetDiary
+
+Me tab > Recipe Import > paste ingredients. Set servings to 8 in the recipe editor afterward and check the food matches.
+
+```
+15 oz canned corn kernels
+29 oz canned french style green beans
+0.5 cup chopped onion
+0.5 cup chopped celery
+1 cup shredded sharp cheddar cheese
+8 oz canned sliced water chestnuts
+10.5 oz cream of celery soup condensed
+0.5 cup sour cream
+96 g Ritz crackers
+8 tbs butter
+```
+
+---
+
 ## Notes
 
 - A side dish, not a protein source. The butter is about 100 cal per serving and the Ritz about 60.
